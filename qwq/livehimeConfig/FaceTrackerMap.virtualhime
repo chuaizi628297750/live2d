@@ -1,0 +1,108 @@
+{
+  "Map": {
+    "FacePositionX": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "FacePositionY": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "FacePositionZ": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "FaceAngleX": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "FaceAngleY": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "FaceAngleZ": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "MouthSmile": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "MouthShrink": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "MouthOpen": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "BrowLeftY": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "BrowRightY": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "BrowAngle": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "TongueOut": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "EyeOpenLeft": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "EyeOpenRight": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "EyeBallLeftX": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "EyeBallLeftY": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "EyeBallRightX": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "EyeBallRightY": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "Mouth_A": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "Mouth_E": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "Mouth_I": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "Mouth_O": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "Mouth_U": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "MousePosX": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    },
+    "MousePosY": {
+      "OnUse": true,
+      "FaceTrackerParameters": []
+    }
+  }
+}
